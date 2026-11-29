@@ -1,23 +1,23 @@
 {
-  "version": "2.8.35",
-  "released": "2026-11-27",
+  "version": "2.8.36",
+  "released": "2026-11-29",
   "changelog": [
-    "Cleaner public page."
+    "TV device redesign"
   ],
   "files": [
     {
       "name": "server.js",
-      "url": "https://raw.githubusercontent.com/svenskman/events-admin/main/releases/v2.8.35/server.js",
-      "sha256": "8f8b14fc05a3268bd004339f900d9c5feedea784879cd33b258552ebe5d93963"
+      "url": "https://raw.githubusercontent.com/svenskman/events-admin/main/releases/v2.8.36/server.js",
+      "sha256": "03e49704cc7da6c0a176a649dc2d611ed2cb85abedf15beb951686424747611f"
     },
     {
       "name": "index.html",
-      "url": "https://raw.githubusercontent.com/svenskman/events-admin/main/releases/v2.8.35/index.html",
-      "sha256": "4c5e643500738da9e8aa77e3c84188ec39f4db25583646f3bafdec758c8bf886"
+      "url": "https://raw.githubusercontent.com/svenskman/events-admin/main/releases/v2.8.36/index.html",
+      "sha256": "5fbb4be7e3fac9a2d3fa02fb58e9856a501b0603d5d5b6bdd528374df94c0331"
     },
     {
       "name": "package.json",
-      "url": "https://raw.githubusercontent.com/svenskman/events-admin/main/releases/v2.8.35/package.json",
+      "url": "https://raw.githubusercontent.com/svenskman/events-admin/main/releases/v2.8.36/package.json",
       "sha256": "709aa227fa691249695996d3d69da6bc7430edc1c7ca677f33318824871fd5bc"
     }
   ]
